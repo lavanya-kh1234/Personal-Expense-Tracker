@@ -82,6 +82,18 @@ python main.py
    python main.py
    ```
 
+## How to Use the Project
+
+1. Run the main.py file.
+2. Register or log in to your account.
+3. Add income and expense records.
+4. Select categories for expenses.
+5. View monthly expense summaries.
+6. Check budget and spending analysis.
+7. View graphical reports.
+8. Exit the application.
+
+   
 ## Conclusion
 This project demonstrates Python programming, file handling,
 authentication, data analysis and visualization through a
