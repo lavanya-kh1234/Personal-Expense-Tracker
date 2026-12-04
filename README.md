@@ -57,4 +57,4 @@ python main.py
 ## Conclusion
 This project demonstrates Python programming, file handling,
 authentication, data analysis and visualization through a
-practical expense management application.
+practical expense management application..
