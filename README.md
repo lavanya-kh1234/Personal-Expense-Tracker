@@ -98,3 +98,16 @@ python main.py
 This project demonstrates Python programming, file handling,
 authentication, data analysis and visualization through a
 practical expense management application..
+
+## Troubleshooting
+
+- Make sure Python is installed.
+- If any library is missing, run:
+
+  ```bash
+  pip install -r requirements.txt
+  ```
+
+- Enter valid income and expense amounts.
+- Run the application from the project folder.
+- Check the login credentials before signing in.
