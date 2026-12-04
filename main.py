@@ -1,4 +1,5 @@
-
+# Main entry point of the Personal Expense Tracker application.
+# Handles user interaction and navigation between project modules.
 from datetime import datetime
 
 from models import Income, Expense, InvalidAmountError
