@@ -54,6 +54,34 @@ python main.py
 - Expense Distribution Histogram
 - Income vs Expense Line Chart
 
+- ## Installation and Setup
+
+1. Install Python on your computer.
+
+2. Clone the repository:
+
+   ```bash
+   git clone https://github.com/lavanya-kh1234/Personal-Expense-Tracker.git
+   ```
+
+3. Open the project folder:
+
+   ```bash
+   cd Personal-Expense-Tracker
+   ```
+
+4. Install the required libraries:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+5. Run the project:
+
+   ```bash
+   python main.py
+   ```
+
 ## Conclusion
 This project demonstrates Python programming, file handling,
 authentication, data analysis and visualization through a
